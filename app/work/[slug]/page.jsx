@@ -28,7 +28,14 @@ export default function WorkPage({ params }) {
         <a href={`mailto:${site.email}`}>{site.email}</a>
       </header>
 
-      <section className="case-hero" style={{ background: p.color, color: p.ink }}>
+      <section
+        className="case-hero"
+        style={
+          p.hideHeroBg
+            ? { background: "transparent", color: p.ink, padding: "40px 0 16px", minHeight: "auto" }
+            : { background: p.color, color: p.ink }
+        }
+      >
         <span className="label">
           {p.kind} · {p.year}
         </span>
@@ -36,20 +43,22 @@ export default function WorkPage({ params }) {
         <p>{p.summary}</p>
       </section>
 
-      <section className="case-meta">
-        <div>
-          <span className="label">Role</span>
-          <p>{p.role}</p>
-        </div>
-        <div>
-          <span className="label">Year</span>
-          <p>{p.year}</p>
-        </div>
-        <div>
-          <span className="label">Tools</span>
-          <p>{p.tools.join(", ")}</p>
-        </div>
-      </section>
+      {!p.hideMeta ? (
+        <section className="case-meta">
+          <div>
+            <span className="label">Role</span>
+            <p>{p.role}</p>
+          </div>
+          <div>
+            <span className="label">Year</span>
+            <p>{p.year}</p>
+          </div>
+          <div>
+            <span className="label">Tools</span>
+            <p>{p.tools.join(", ")}</p>
+          </div>
+        </section>
+      ) : null}
 
       {p.facts?.length ? (
         <section className="case-facts-grid">
@@ -90,14 +99,16 @@ export default function WorkPage({ params }) {
       ) : null}
 
       <section className="case-body">
-        {p.image ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={p.image} alt={p.title} style={{ width: "100%", borderRadius: 24, boxShadow: "0 20px 50px rgba(0,0,0,0.5)" }} />
-        ) : (
-          <div className="case-image" style={{ background: p.color, color: p.ink }}>
-            <span className="label">Add a cover image in data/site.js</span>
-          </div>
-        )}
+        {!p.hideCover ? (
+          p.image ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={p.image} alt={p.title} style={{ width: "100%", borderRadius: 24, boxShadow: "0 20px 50px rgba(0,0,0,0.5)" }} />
+          ) : (
+            <div className="case-image" style={{ background: p.color, color: p.ink }}>
+              <span className="label">Add a cover image in data/site.js</span>
+            </div>
+          )
+        ) : null}
         {p.sections.map((s, i) => (
           <article key={s.title || i}>
             <span className="label">{String(i + 1).padStart(2, "0")}</span>
@@ -147,7 +158,7 @@ export default function WorkPage({ params }) {
                 {s.images?.map((imgSrc, imgIdx) => {
                   const isVideo = /\.(mp4|webm|mov)$/i.test(imgSrc);
                   return (
-                    <div key={imgSrc} className="case-img-card">
+                    <div key={imgSrc} className={`case-img-card${s.fullPage ? " fullpage" : ""}`}>
                       {isVideo ? (
                         <video
                           src={imgSrc}
@@ -160,7 +171,9 @@ export default function WorkPage({ params }) {
                         />
                       ) : (
                         // eslint-disable-next-line @next/next/no-img-element
-                        <img src={imgSrc} alt={s.captions?.[imgIdx] || `${s.title} visual ${imgIdx + 1}`} loading="lazy" />
+                        <a href={imgSrc} target="_blank" rel="noreferrer" style={{ display: "block" }}>
+                          <img src={imgSrc} alt={s.captions?.[imgIdx] || `${s.title} visual ${imgIdx + 1}`} loading="lazy" />
+                        </a>
                       )}
                       {s.captions?.[imgIdx] ? (
                         <span className="case-caption">{s.captions[imgIdx]}</span>
