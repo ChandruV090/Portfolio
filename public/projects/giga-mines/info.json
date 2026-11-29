@@ -1,0 +1,78 @@
+{
+  "title": "Giga Mines",
+  "kind": "Website Design",
+  "category": "design",
+  "size": "tall",
+  "year": "2026",
+  "order": 7,
+  "tagline": "Extracting what matters. Refining the future.",
+  "summary": "India's first giga-scale recycling complex, given a website that explains a circular supply chain in one scroll.",
+  "role": "Lead UI/UX Designer",
+  "tools": ["Figma"],
+  "color": "#E86A1C",
+  "ink": "#F2F2F2",
+  "liveUrl": null,
+  "status": "Design",
+  "cta": "Visit site",
+  "hideHeroBg": true,
+  "hideMeta": true,
+  "hideCover": true,
+  "facts": [
+    { "label": "Role", "value": "Lead UI/UX Designer (2026)" },
+    { "label": "Discipline", "value": "Web Design" },
+    { "label": "Focus", "value": "Landing page, Information architecture, Motion" },
+    { "label": "Status", "value": "Design complete" }
+  ],
+  "sections": [
+    {
+      "title": "The problem",
+      "text": [
+        "Giga Mines recovers lithium, cobalt, nickel and rare-earth elements from end-of-life batteries and magnets. That is a hard story to tell: it is technical and it is industrial, and the audiences are very different — EV makers, cell manufacturers, defence and investors. The site had to make a complex process feel simple and credible. It also had to be honest about which technologies are commercial and which are still in pilot."
+      ],
+      "images": ["05-hero-new.jpg", "09-supply-security.jpg"],
+      "captions": [
+        "Hero — Extracting what matters. Refining the future.",
+        "Supply Security Starts at Home — the domestic traceable loop"
+      ],
+      "layout": "wide"
+    },
+    {
+      "title": "Key decisions",
+      "bullets": [
+        {
+          "title": "One loop, three steps",
+          "text": "I reduced the whole operation to Recycle → Recover → Refine. That loop runs through the site from the hero tags to the \"From linear to circular\" section, so visitors always know where they are in the story."
+        },
+        {
+          "title": "Honestly labelled technology",
+          "text": "Battery recycling carries a Commercial badge and magnet recycling carries a Pilot badge. Being upfront about maturity builds more trust with industrial buyers than overclaiming."
+        },
+        {
+          "title": "A material-first visual language",
+          "text": "The palette is near-black with molten orange accents to echo refining heat, and the condensed uppercase headlines feel industrial. The element tiles (Li, Co, Ni, Mn, Nd, Dy…) turn abstract chemistry into something you can scan."
+        },
+        {
+          "title": "Route-in by industry",
+          "text": "Six sector cards (EV, battery manufacturing, energy storage, electronics, renewables, defence) each lead into a tailored enquiry. The single long form at the end then branches by intent: supply feed, buy materials, invest or collaborate."
+        }
+      ],
+      "images": ["07-three-steps-new.png", "06-technologies-new.jpg", "08-inside-giga-mines.png"],
+      "captions": [
+        "One Complex. Three Steps. One Loop. — the Recycle / Recover / Refine cards",
+        "Two Technologies. Honestly Labelled. — Battery Recycling (Commercial) and Magnet Recycling (Pilot)",
+        "Inside Giga Mines — interactive warehouse-to-dispatch walkthrough"
+      ],
+      "layout": "wide"
+    },
+    {
+      "title": "Full design",
+      "fullPage": true,
+      "text": [
+        "The complete single-page experience across 12 sections — from the hero and key stats, through the supply-security story, the three-step process, an interactive warehouse-to-dispatch walkthrough, technologies, elements, industries, the circular slider and news, ending at a segmented partnership form. Click the image to view it at full size."
+      ],
+      "images": ["full-page-alt.jpg"],
+      "captions": ["Full-page design — click to open at full size"],
+      "layout": "wide"
+    }
+  ]
+}
