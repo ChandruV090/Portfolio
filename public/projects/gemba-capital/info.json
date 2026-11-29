@@ -1,0 +1,78 @@
+{
+  "title": "Gemba Capital",
+  "kind": "Website Design",
+  "category": "design",
+  "size": "tall",
+  "year": "2026",
+  "order": 8,
+  "tagline": "Building for the Ambitious.",
+  "summary": "A pre-seed and seed venture capital fund website built to signal founder-first conviction, portfolio proof, and fast decisions.",
+  "role": "Lead UI/UX Designer",
+  "tools": ["Figma"],
+  "color": "#16A34A",
+  "ink": "#F2F2F2",
+  "liveUrl": null,
+  "status": "Design",
+  "cta": "Visit site",
+  "hideHeroBg": true,
+  "hideMeta": true,
+  "hideCover": true,
+  "facts": [
+    { "label": "Role", "value": "Lead UI/UX Designer (2026)" },
+    { "label": "Discipline", "value": "Web Design" },
+    { "label": "Focus", "value": "Landing page, Visual system, Interactive portfolio" },
+    { "label": "Status", "value": "Design complete" }
+  ],
+  "sections": [
+    {
+      "title": "The problem",
+      "text": [
+        "Early-stage venture capital websites often look identical — generic dark templates or dense text walls that feel distant from founders. Gemba Capital needed a site that immediately communicates speed, institutional backing, and conviction across Fintech, Consumer Tech, and B2B Platforms, while making it effortless for ambitious founders to pitch."
+      ],
+      "images": ["01-hero.jpg", "02-track-record.jpg"],
+      "captions": [
+        "Hero — Building for the Ambitious. Paired with a founder dashboard preview and key fund proof points.",
+        "Track Record — 60+ startups, ₹88cr raised, and 30% Series A graduation rate."
+      ],
+      "layout": "wide"
+    },
+    {
+      "title": "Key decisions",
+      "bullets": [
+        {
+          "title": "Founder-first hero with live proof",
+          "text": "The hero pairs bold typography with a tactile mobile dashboard and term-sheet card showing a 14-day decision cycle, backed immediately by 60+ startups, ₹88cr raised, and 76% Series A graduation."
+        },
+        {
+          "title": "Clear investment philosophy",
+          "text": "Four structured cards (What matters most to us, What we like, What we don't look at, How we nurture) set expectations transparently before a founder ever sends a deck."
+        },
+        {
+          "title": "Interactive portfolio list",
+          "text": "The Select Portfolio table keeps the page clean while revealing company status, co-investors (like Sequoia and Tiger Global), and sector tags on hover."
+        },
+        {
+          "title": "Editorial insights & chronicles",
+          "text": "Podcasts, year-end reviews, and thesis essays live in a scannable three-column grid so founders can learn how the fund thinks."
+        }
+      ],
+      "images": ["03-philosophy.jpg", "04-portfolio.png", "05-chronicles.jpg"],
+      "captions": [
+        "Philosophy — We are unconventional. We are uninhibited.",
+        "Select Portfolio — Category creators, backed early with interactive hover preview.",
+        "Chronicles — Built for founders who think ahead."
+      ],
+      "layout": "wide"
+    },
+    {
+      "title": "Full design",
+      "fullPage": true,
+      "text": [
+        "The complete single-page website design from the hero and investment philosophy through track record, interactive portfolio, leadership, founder testimonials, chronicles, and pitch CTA. Click the image to view it at full size."
+      ],
+      "images": ["full-page.jpg"],
+      "captions": ["Full-page design — click to open at full size"],
+      "layout": "wide"
+    }
+  ]
+}

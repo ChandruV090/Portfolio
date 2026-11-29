@@ -1,0 +1,78 @@
+{
+  "title": "OneHubPOS Website",
+  "kind": "Website Design",
+  "category": "design",
+  "size": "tall",
+  "year": "2026",
+  "order": 9,
+  "tagline": "Boost efficiency and maximize sales with our POS software.",
+  "summary": "A conversion-focused SaaS marketing website for OneHubPOS, tailored for retail, restaurant, and liquor businesses.",
+  "role": "Lead UI/UX Designer",
+  "tools": ["Figma"],
+  "color": "#1D4ED8",
+  "ink": "#F2F2F2",
+  "liveUrl": null,
+  "status": "Design",
+  "cta": "Visit site",
+  "hideHeroBg": true,
+  "hideMeta": true,
+  "hideCover": true,
+  "facts": [
+    { "label": "Role", "value": "Lead UI/UX Designer (2026)" },
+    { "label": "Discipline", "value": "Web Design" },
+    { "label": "Focus", "value": "SaaS landing page, Product UI cards, Conversion flow" },
+    { "label": "Status", "value": "Design complete" }
+  ],
+  "sections": [
+    {
+      "title": "The problem",
+      "text": [
+        "OneHubPOS serves three distinct verticals — retail, restaurant, and liquor stores — each with different workflows and buying triggers. The website needed to showcase the actual POS product experience immediately, explain core capabilities without jargon, and guide visitors smoothly into a demo, pricing conversation, or free trial."
+      ],
+      "images": ["01-hero.png", "02-benefits.jpg"],
+      "captions": [
+        "Hero — Boost efficiency and maximize sales with an interactive POS menu & live sales preview.",
+        "Key benefits — Interactive UI mini-cards for Checkout, Inventory, Reporting, and Integrations."
+      ],
+      "layout": "wide"
+    },
+    {
+      "title": "Key decisions",
+      "bullets": [
+        {
+          "title": "Product UI inside the hero & benefits",
+          "text": "Instead of stock photos, every capability card embeds real simplified UI components — checkout totals, stock bars, end-of-day charts, and sync status."
+        },
+        {
+          "title": "Three clear conversion paths",
+          "text": "A dedicated high-contrast blue banner routes visitors by intent: schedule a free demo, speak with POS experts, or start a free trial."
+        },
+        {
+          "title": "Mobile companion showcase",
+          "text": "The transformation section highlights on-the-go gross sales, taxes, orders, and AI assistant queries in a centered mobile frame."
+        },
+        {
+          "title": "Vertical-specific entry cards",
+          "text": "Dedicated cards for Retail, Restaurant, and Liquor businesses give each buyer a tailored starting point."
+        }
+      ],
+      "images": ["03-cta.png", "04-transform.png", "05-products.jpg"],
+      "captions": [
+        "Conversion banner — Schedule a free demo, Speak with POS experts, or Start your free trial.",
+        "Mobile transformation — Real-time store metrics and AI assistant on mobile.",
+        "Other products — Tailored POS entry routes for Retail, Restaurant, and Liquor."
+      ],
+      "layout": "wide"
+    },
+    {
+      "title": "Full design",
+      "fullPage": true,
+      "text": [
+        "The complete single-page SaaS website from the hero and key benefits through conversion banners, mobile transformation, why choose us, vertical product cards, FAQ, and footer. Click the image to view it at full size."
+      ],
+      "images": ["full-page.jpg"],
+      "captions": ["Full-page design — click to open at full size"],
+      "layout": "wide"
+    }
+  ]
+}

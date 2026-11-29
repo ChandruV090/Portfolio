@@ -1,0 +1,77 @@
+{
+  "title": "Halden Health",
+  "kind": "Website Design",
+  "category": "design",
+  "size": "tall",
+  "year": "2026",
+  "order": 10,
+  "tagline": "Care that begins with being heard.",
+  "summary": "A neighborhood clinic website designed around unhurried 45-minute visits, plain-language care plans, and one clinician who follows your care.",
+  "role": "Lead UI/UX Designer",
+  "tools": ["Figma"],
+  "color": "#063D2B",
+  "ink": "#F2F2F2",
+  "liveUrl": null,
+  "status": "Design",
+  "cta": "Visit site",
+  "hideHeroBg": true,
+  "hideMeta": true,
+  "hideCover": true,
+  "facts": [
+    { "label": "Role", "value": "Lead UI/UX Designer (2026)" },
+    { "label": "Discipline", "value": "Web Design" },
+    { "label": "Focus", "value": "Landing page, Healthcare UX, Visual system" },
+    { "label": "Status", "value": "Design complete" }
+  ],
+  "sections": [
+    {
+      "title": "The problem",
+      "text": [
+        "Most clinic websites feel either sterile and transactional or overwhelming with medical jargon. Halden Health is built around a calmer model — 45-minute first visits, a named clinician, and a plain-language plan before you leave. The website needed to make patients feel heard on the first scroll and clearly guide them to book the right visit."
+      ],
+      "images": ["01-hero.jpg", "02-care-areas.png"],
+      "captions": [
+        "Hero — Care that begins with being heard, highlighting 45-minute visits and named clinicians.",
+        "Care Areas — Six areas of care with a single continuous record and direct visit booking."
+      ],
+      "layout": "wide"
+    },
+    {
+      "title": "Key decisions",
+      "bullets": [
+        {
+          "title": "Human-first hero with four promises",
+          "text": "A warm clinician-patient photograph sits under calm emerald tones, surrounded by four tangible promises: Named clinician, 45-minute visit, Plain-language plan, and Same-day summary."
+        },
+        {
+          "title": "Six areas of care, one entry",
+          "text": "Patients don't have to guess specialties — Primary care leads as the default starting point alongside Heart, Women's health, Children, Mind & mood, and Tests & scans."
+        },
+        {
+          "title": "Transparent clinical reasoning",
+          "text": "The 'One visit, in three scenes' section pairs live vitals with clear test rationale (what's worth doing vs. what's skipped) so care feels collaborative."
+        },
+        {
+          "title": "Bento proof of personal follow-up",
+          "text": "Preventive heart checks, human-explained results, and direct clinician messaging sit together in a scannable bento layout."
+        }
+      ],
+      "images": ["03-approach.jpg", "04-heart-bento.png"],
+      "captions": [
+        "Our Approach — One visit, in three scenes with plain-language next steps.",
+        "Heart & Circulation — Preventive metrics, human-explained results, and direct messaging."
+      ],
+      "layout": "wide"
+    },
+    {
+      "title": "Full design",
+      "fullPage": true,
+      "text": [
+        "The complete single-page clinic experience — from the hero and six care areas through the three-scene visit approach, heart-check bento, first-visit timeline, booking form, and FAQ. Click the image to view it at full size."
+      ],
+      "images": ["full-page.png"],
+      "captions": ["Full-page design — click to open at full size"],
+      "layout": "wide"
+    }
+  ]
+}
