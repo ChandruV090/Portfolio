@@ -17,6 +17,11 @@
       "Figma"
     ],
     "liveUrl": null,
+    "cta": "Case study",
+    "status": null,
+    "hideMeta": false,
+    "hideHeroBg": false,
+    "hideCover": false,
     "image": "/projects/kiosk-interface/cover.jpg",
     "gallery": [
       "/projects/kiosk-interface/01-welcome.png",
@@ -362,7 +367,12 @@
       "Figma",
       "Prototyping"
     ],
-    "liveUrl": null,
+    "liveUrl": "https://www.figma.com/proto/qZCFTxKWUuc5V1zpzeueti/MailMind?node-id=112-3&viewport=12711%2C4930%2C0.37&t=qYDgQmyWsUkBhZ29-1&scaling=contain&content-scaling=fixed&starting-point-node-id=112%3A3&page-id=0%3A1",
+    "cta": null,
+    "status": null,
+    "hideMeta": false,
+    "hideHeroBg": false,
+    "hideCover": false,
     "image": "/projects/mailmind/cover.png",
     "gallery": [
       "/projects/mailmind/01-morning-brief.png",
@@ -754,6 +764,11 @@
       "Figma"
     ],
     "liveUrl": null,
+    "cta": null,
+    "status": null,
+    "hideMeta": false,
+    "hideHeroBg": false,
+    "hideCover": false,
     "image": "/projects/merchant-app/cover.png",
     "gallery": [
       "/projects/merchant-app/01-onboarding.png",
@@ -1071,6 +1086,11 @@
       "Figma"
     ],
     "liveUrl": null,
+    "cta": null,
+    "status": null,
+    "hideMeta": false,
+    "hideHeroBg": false,
+    "hideCover": false,
     "image": "/projects/staff-login-clock-in/cover.png",
     "gallery": [
       "/projects/staff-login-clock-in/01-pin-and-welcome.png",
@@ -1371,6 +1391,11 @@
       "Photoshop"
     ],
     "liveUrl": "https://www.behance.net/gallery/249920635/TablePOS-mPOS-System",
+    "cta": null,
+    "status": null,
+    "hideMeta": false,
+    "hideHeroBg": false,
+    "hideCover": false,
     "image": "/projects/table-mpos/cover.jpg",
     "gallery": [
       "/projects/table-mpos/10-grid-system.jpg",
@@ -1671,6 +1696,129 @@
     ]
   },
   {
+    "slug": "giga-mines",
+    "title": "Giga Mines",
+    "kind": "Website Design",
+    "category": "design",
+    "size": "tall",
+    "variant": "card",
+    "order": 7,
+    "year": "2026",
+    "color": "#E86A1C",
+    "ink": "#F2F2F2",
+    "tagline": "Extracting what matters. Refining the future.",
+    "summary": "India's first giga-scale recycling complex, given a website that explains a circular supply chain in one scroll.",
+    "role": "Lead UI/UX Designer",
+    "tools": [
+      "Figma"
+    ],
+    "liveUrl": null,
+    "cta": "Visit site",
+    "status": "Design",
+    "hideMeta": true,
+    "hideHeroBg": true,
+    "hideCover": true,
+    "image": "/projects/giga-mines/cover.png",
+    "gallery": [
+      "/projects/giga-mines/01-hero.png",
+      "/projects/giga-mines/02-supply-security.png",
+      "/projects/giga-mines/03-three-step-loop.png",
+      "/projects/giga-mines/03-three-steps.png",
+      "/projects/giga-mines/04-technologies.png",
+      "/projects/giga-mines/04-two-technologies.png",
+      "/projects/giga-mines/05-hero-new.jpg",
+      "/projects/giga-mines/06-technologies-new.jpg",
+      "/projects/giga-mines/07-three-steps-new.png",
+      "/projects/giga-mines/08-inside-giga-mines.png",
+      "/projects/giga-mines/09-supply-security.jpg",
+      "/projects/giga-mines/full-page-alt.jpg",
+      "/projects/giga-mines/full-page-new.jpg"
+    ],
+    "facts": [
+      {
+        "label": "Role",
+        "value": "Lead UI/UX Designer (2026)"
+      },
+      {
+        "label": "Discipline",
+        "value": "Web Design"
+      },
+      {
+        "label": "Focus",
+        "value": "Landing page, Information architecture, Motion"
+      },
+      {
+        "label": "Status",
+        "value": "Design complete"
+      }
+    ],
+    "stats": [],
+    "flow": [],
+    "sections": [
+      {
+        "title": "The problem",
+        "text": [
+          "Giga Mines recovers lithium, cobalt, nickel and rare-earth elements from end-of-life batteries and magnets. That is a hard story to tell: it is technical and it is industrial, and the audiences are very different — EV makers, cell manufacturers, defence and investors. The site had to make a complex process feel simple and credible. It also had to be honest about which technologies are commercial and which are still in pilot."
+        ],
+        "images": [
+          "/projects/giga-mines/05-hero-new.jpg",
+          "/projects/giga-mines/09-supply-security.jpg"
+        ],
+        "captions": [
+          "Hero — Extracting what matters. Refining the future.",
+          "Supply Security Starts at Home — the domestic traceable loop"
+        ],
+        "layout": "wide"
+      },
+      {
+        "title": "Key decisions",
+        "bullets": [
+          {
+            "title": "One loop, three steps",
+            "text": "I reduced the whole operation to Recycle → Recover → Refine. That loop runs through the site from the hero tags to the \"From linear to circular\" section, so visitors always know where they are in the story."
+          },
+          {
+            "title": "Honestly labelled technology",
+            "text": "Battery recycling carries a Commercial badge and magnet recycling carries a Pilot badge. Being upfront about maturity builds more trust with industrial buyers than overclaiming."
+          },
+          {
+            "title": "A material-first visual language",
+            "text": "The palette is near-black with molten orange accents to echo refining heat, and the condensed uppercase headlines feel industrial. The element tiles (Li, Co, Ni, Mn, Nd, Dy…) turn abstract chemistry into something you can scan."
+          },
+          {
+            "title": "Route-in by industry",
+            "text": "Six sector cards (EV, battery manufacturing, energy storage, electronics, renewables, defence) each lead into a tailored enquiry. The single long form at the end then branches by intent: supply feed, buy materials, invest or collaborate."
+          }
+        ],
+        "images": [
+          "/projects/giga-mines/07-three-steps-new.png",
+          "/projects/giga-mines/06-technologies-new.jpg",
+          "/projects/giga-mines/08-inside-giga-mines.png"
+        ],
+        "captions": [
+          "One Complex. Three Steps. One Loop. — the Recycle / Recover / Refine cards",
+          "Two Technologies. Honestly Labelled. — Battery Recycling (Commercial) and Magnet Recycling (Pilot)",
+          "Inside Giga Mines — interactive warehouse-to-dispatch walkthrough"
+        ],
+        "layout": "wide"
+      },
+      {
+        "title": "Full design",
+        "fullPage": true,
+        "text": [
+          "The complete single-page experience across 12 sections — from the hero and key stats, through the supply-security story, the three-step process, an interactive warehouse-to-dispatch walkthrough, technologies, elements, industries, the circular slider and news, ending at a segmented partnership form. Click the image to view it at full size."
+        ],
+        "images": [
+          "/projects/giga-mines/full-page-alt.jpg"
+        ],
+        "captions": [
+          "Full-page design — click to open at full size"
+        ],
+        "layout": "wide"
+      }
+    ]
+  },
+  {
     "slug": "table-ordering-app",
     "title": "Table Ordering App",
     "kind": "Product — Tablet POS, table service",
@@ -1688,6 +1836,11 @@
       "Figma"
     ],
     "liveUrl": null,
+    "cta": null,
+    "status": null,
+    "hideMeta": false,
+    "hideHeroBg": false,
+    "hideCover": false,
     "image": "/projects/table-ordering-app/cover.jpg",
     "gallery": [
       "/projects/table-ordering-app/01-floor-and-details.png",
@@ -1930,6 +2083,351 @@
             "text": "A way to reverse a merge or move, with a visible history for managers."
           }
         ]
+      }
+    ]
+  },
+  {
+    "slug": "gemba-capital",
+    "title": "Gemba Capital",
+    "kind": "Website Design",
+    "category": "design",
+    "size": "tall",
+    "variant": "card",
+    "order": 8,
+    "year": "2026",
+    "color": "#16A34A",
+    "ink": "#F2F2F2",
+    "tagline": "Building for the Ambitious.",
+    "summary": "A pre-seed and seed venture capital fund website built to signal founder-first conviction, portfolio proof, and fast decisions.",
+    "role": "Lead UI/UX Designer",
+    "tools": [
+      "Figma"
+    ],
+    "liveUrl": null,
+    "cta": "Visit site",
+    "status": "Design",
+    "hideMeta": true,
+    "hideHeroBg": true,
+    "hideCover": true,
+    "image": "/projects/gemba-capital/cover.jpg",
+    "gallery": [
+      "/projects/gemba-capital/01-hero.jpg",
+      "/projects/gemba-capital/02-track-record.jpg",
+      "/projects/gemba-capital/03-philosophy.jpg",
+      "/projects/gemba-capital/04-portfolio.png",
+      "/projects/gemba-capital/05-chronicles.jpg",
+      "/projects/gemba-capital/full-page.jpg"
+    ],
+    "facts": [
+      {
+        "label": "Role",
+        "value": "Lead UI/UX Designer (2026)"
+      },
+      {
+        "label": "Discipline",
+        "value": "Web Design"
+      },
+      {
+        "label": "Focus",
+        "value": "Landing page, Visual system, Interactive portfolio"
+      },
+      {
+        "label": "Status",
+        "value": "Design complete"
+      }
+    ],
+    "stats": [],
+    "flow": [],
+    "sections": [
+      {
+        "title": "The problem",
+        "text": [
+          "Early-stage venture capital websites often look identical — generic dark templates or dense text walls that feel distant from founders. Gemba Capital needed a site that immediately communicates speed, institutional backing, and conviction across Fintech, Consumer Tech, and B2B Platforms, while making it effortless for ambitious founders to pitch."
+        ],
+        "images": [
+          "/projects/gemba-capital/01-hero.jpg",
+          "/projects/gemba-capital/02-track-record.jpg"
+        ],
+        "captions": [
+          "Hero — Building for the Ambitious. Paired with a founder dashboard preview and key fund proof points.",
+          "Track Record — 60+ startups, ₹88cr raised, and 30% Series A graduation rate."
+        ],
+        "layout": "wide"
+      },
+      {
+        "title": "Key decisions",
+        "bullets": [
+          {
+            "title": "Founder-first hero with live proof",
+            "text": "The hero pairs bold typography with a tactile mobile dashboard and term-sheet card showing a 14-day decision cycle, backed immediately by 60+ startups, ₹88cr raised, and 76% Series A graduation."
+          },
+          {
+            "title": "Clear investment philosophy",
+            "text": "Four structured cards (What matters most to us, What we like, What we don't look at, How we nurture) set expectations transparently before a founder ever sends a deck."
+          },
+          {
+            "title": "Interactive portfolio list",
+            "text": "The Select Portfolio table keeps the page clean while revealing company status, co-investors (like Sequoia and Tiger Global), and sector tags on hover."
+          },
+          {
+            "title": "Editorial insights & chronicles",
+            "text": "Podcasts, year-end reviews, and thesis essays live in a scannable three-column grid so founders can learn how the fund thinks."
+          }
+        ],
+        "images": [
+          "/projects/gemba-capital/03-philosophy.jpg",
+          "/projects/gemba-capital/04-portfolio.png",
+          "/projects/gemba-capital/05-chronicles.jpg"
+        ],
+        "captions": [
+          "Philosophy — We are unconventional. We are uninhibited.",
+          "Select Portfolio — Category creators, backed early with interactive hover preview.",
+          "Chronicles — Built for founders who think ahead."
+        ],
+        "layout": "wide"
+      },
+      {
+        "title": "Full design",
+        "fullPage": true,
+        "text": [
+          "The complete single-page website design from the hero and investment philosophy through track record, interactive portfolio, leadership, founder testimonials, chronicles, and pitch CTA. Click the image to view it at full size."
+        ],
+        "images": [
+          "/projects/gemba-capital/full-page.jpg"
+        ],
+        "captions": [
+          "Full-page design — click to open at full size"
+        ],
+        "layout": "wide"
+      }
+    ]
+  },
+  {
+    "slug": "onehubpos-website",
+    "title": "OneHubPOS Website",
+    "kind": "Website Design",
+    "category": "design",
+    "size": "tall",
+    "variant": "card",
+    "order": 9,
+    "year": "2026",
+    "color": "#1D4ED8",
+    "ink": "#F2F2F2",
+    "tagline": "Boost efficiency and maximize sales with our POS software.",
+    "summary": "A conversion-focused SaaS marketing website for OneHubPOS, tailored for retail, restaurant, and liquor businesses.",
+    "role": "Lead UI/UX Designer",
+    "tools": [
+      "Figma"
+    ],
+    "liveUrl": null,
+    "cta": "Visit site",
+    "status": "Design",
+    "hideMeta": true,
+    "hideHeroBg": true,
+    "hideCover": true,
+    "image": "/projects/onehubpos-website/cover.png",
+    "gallery": [
+      "/projects/onehubpos-website/01-hero.png",
+      "/projects/onehubpos-website/02-benefits.jpg",
+      "/projects/onehubpos-website/03-cta.png",
+      "/projects/onehubpos-website/04-transform.png",
+      "/projects/onehubpos-website/05-products.jpg",
+      "/projects/onehubpos-website/full-page.jpg"
+    ],
+    "facts": [
+      {
+        "label": "Role",
+        "value": "Lead UI/UX Designer (2026)"
+      },
+      {
+        "label": "Discipline",
+        "value": "Web Design"
+      },
+      {
+        "label": "Focus",
+        "value": "SaaS landing page, Product UI cards, Conversion flow"
+      },
+      {
+        "label": "Status",
+        "value": "Design complete"
+      }
+    ],
+    "stats": [],
+    "flow": [],
+    "sections": [
+      {
+        "title": "The problem",
+        "text": [
+          "OneHubPOS serves three distinct verticals — retail, restaurant, and liquor stores — each with different workflows and buying triggers. The website needed to showcase the actual POS product experience immediately, explain core capabilities without jargon, and guide visitors smoothly into a demo, pricing conversation, or free trial."
+        ],
+        "images": [
+          "/projects/onehubpos-website/01-hero.png",
+          "/projects/onehubpos-website/02-benefits.jpg"
+        ],
+        "captions": [
+          "Hero — Boost efficiency and maximize sales with an interactive POS menu & live sales preview.",
+          "Key benefits — Interactive UI mini-cards for Checkout, Inventory, Reporting, and Integrations."
+        ],
+        "layout": "wide"
+      },
+      {
+        "title": "Key decisions",
+        "bullets": [
+          {
+            "title": "Product UI inside the hero & benefits",
+            "text": "Instead of stock photos, every capability card embeds real simplified UI components — checkout totals, stock bars, end-of-day charts, and sync status."
+          },
+          {
+            "title": "Three clear conversion paths",
+            "text": "A dedicated high-contrast blue banner routes visitors by intent: schedule a free demo, speak with POS experts, or start a free trial."
+          },
+          {
+            "title": "Mobile companion showcase",
+            "text": "The transformation section highlights on-the-go gross sales, taxes, orders, and AI assistant queries in a centered mobile frame."
+          },
+          {
+            "title": "Vertical-specific entry cards",
+            "text": "Dedicated cards for Retail, Restaurant, and Liquor businesses give each buyer a tailored starting point."
+          }
+        ],
+        "images": [
+          "/projects/onehubpos-website/03-cta.png",
+          "/projects/onehubpos-website/04-transform.png",
+          "/projects/onehubpos-website/05-products.jpg"
+        ],
+        "captions": [
+          "Conversion banner — Schedule a free demo, Speak with POS experts, or Start your free trial.",
+          "Mobile transformation — Real-time store metrics and AI assistant on mobile.",
+          "Other products — Tailored POS entry routes for Retail, Restaurant, and Liquor."
+        ],
+        "layout": "wide"
+      },
+      {
+        "title": "Full design",
+        "fullPage": true,
+        "text": [
+          "The complete single-page SaaS website from the hero and key benefits through conversion banners, mobile transformation, why choose us, vertical product cards, FAQ, and footer. Click the image to view it at full size."
+        ],
+        "images": [
+          "/projects/onehubpos-website/full-page.jpg"
+        ],
+        "captions": [
+          "Full-page design — click to open at full size"
+        ],
+        "layout": "wide"
+      }
+    ]
+  },
+  {
+    "slug": "halden-health",
+    "title": "Halden Health",
+    "kind": "Website Design",
+    "category": "design",
+    "size": "tall",
+    "variant": "card",
+    "order": 10,
+    "year": "2026",
+    "color": "#063D2B",
+    "ink": "#F2F2F2",
+    "tagline": "Care that begins with being heard.",
+    "summary": "A neighborhood clinic website designed around unhurried 45-minute visits, plain-language care plans, and one clinician who follows your care.",
+    "role": "Lead UI/UX Designer",
+    "tools": [
+      "Figma"
+    ],
+    "liveUrl": null,
+    "cta": "Visit site",
+    "status": "Design",
+    "hideMeta": true,
+    "hideHeroBg": true,
+    "hideCover": true,
+    "image": "/projects/halden-health/cover.jpg",
+    "gallery": [
+      "/projects/halden-health/01-hero.jpg",
+      "/projects/halden-health/02-care-areas.png",
+      "/projects/halden-health/03-approach.jpg",
+      "/projects/halden-health/04-heart-bento.png",
+      "/projects/halden-health/full-page.png"
+    ],
+    "facts": [
+      {
+        "label": "Role",
+        "value": "Lead UI/UX Designer (2026)"
+      },
+      {
+        "label": "Discipline",
+        "value": "Web Design"
+      },
+      {
+        "label": "Focus",
+        "value": "Landing page, Healthcare UX, Visual system"
+      },
+      {
+        "label": "Status",
+        "value": "Design complete"
+      }
+    ],
+    "stats": [],
+    "flow": [],
+    "sections": [
+      {
+        "title": "The problem",
+        "text": [
+          "Most clinic websites feel either sterile and transactional or overwhelming with medical jargon. Halden Health is built around a calmer model — 45-minute first visits, a named clinician, and a plain-language plan before you leave. The website needed to make patients feel heard on the first scroll and clearly guide them to book the right visit."
+        ],
+        "images": [
+          "/projects/halden-health/01-hero.jpg",
+          "/projects/halden-health/02-care-areas.png"
+        ],
+        "captions": [
+          "Hero — Care that begins with being heard, highlighting 45-minute visits and named clinicians.",
+          "Care Areas — Six areas of care with a single continuous record and direct visit booking."
+        ],
+        "layout": "wide"
+      },
+      {
+        "title": "Key decisions",
+        "bullets": [
+          {
+            "title": "Human-first hero with four promises",
+            "text": "A warm clinician-patient photograph sits under calm emerald tones, surrounded by four tangible promises: Named clinician, 45-minute visit, Plain-language plan, and Same-day summary."
+          },
+          {
+            "title": "Six areas of care, one entry",
+            "text": "Patients don't have to guess specialties — Primary care leads as the default starting point alongside Heart, Women's health, Children, Mind & mood, and Tests & scans."
+          },
+          {
+            "title": "Transparent clinical reasoning",
+            "text": "The 'One visit, in three scenes' section pairs live vitals with clear test rationale (what's worth doing vs. what's skipped) so care feels collaborative."
+          },
+          {
+            "title": "Bento proof of personal follow-up",
+            "text": "Preventive heart checks, human-explained results, and direct clinician messaging sit together in a scannable bento layout."
+          }
+        ],
+        "images": [
+          "/projects/halden-health/03-approach.jpg",
+          "/projects/halden-health/04-heart-bento.png"
+        ],
+        "captions": [
+          "Our Approach — One visit, in three scenes with plain-language next steps.",
+          "Heart & Circulation — Preventive metrics, human-explained results, and direct messaging."
+        ],
+        "layout": "wide"
+      },
+      {
+        "title": "Full design",
+        "fullPage": true,
+        "text": [
+          "The complete single-page clinic experience — from the hero and six care areas through the three-scene visit approach, heart-check bento, first-visit timeline, booking form, and FAQ. Click the image to view it at full size."
+        ],
+        "images": [
+          "/projects/halden-health/full-page.png"
+        ],
+        "captions": [
+          "Full-page design — click to open at full size"
+        ],
+        "layout": "wide"
       }
     ]
   }
