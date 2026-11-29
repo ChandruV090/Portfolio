@@ -183,7 +183,7 @@ function ProjectTile({ project }) {
         <p className="muted">{desc}</p>
         <div className="row gap">
           <Link href={href} className="pill-btn">
-            Case study <Icon name="arrow-right" size={15} />
+            {project.cta || (project.category === "design" ? "Visit site" : "Case study")} <Icon name="arrow-right" size={15} />
           </Link>
           {project.liveUrl ? (
             <a href={project.liveUrl} target="_blank" rel="noreferrer" className="pill-btn pill-btn-cream">
