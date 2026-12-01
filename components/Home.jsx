@@ -168,7 +168,7 @@ function GlobeTile() {
 
 function ProjectTile({ project }) {
   const href = `/work/${project.slug}`;
-  const status = project.status || "Case study";
+  const status = project.status || (project.category === "design" ? "Design" : "Case study");
   const desc = project.tagline || project.summary;
 
   return (
