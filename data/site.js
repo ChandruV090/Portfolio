@@ -38,6 +38,8 @@ export const site = {
     { name: "FigJam", level: "Primary" },
     { name: "Prototyping", level: "In my workflow" },
     { name: "AI tools", level: "In my workflow" },
+    { name: "Adobe Illustrator", level: "Visual design" },
+    { name: "Adobe Photoshop", level: "Visual design" },
   ],
   todos: [
     { text: "Design a POS used by real shops", done: true },
