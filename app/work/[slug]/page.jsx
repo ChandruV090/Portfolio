@@ -31,7 +31,7 @@ export default function WorkPage({ params }) {
       <section
         className="case-hero"
         style={
-          p.hideHeroBg
+          p.hideHeroBg || p.category === "design"
             ? { background: "transparent", color: p.ink, padding: "40px 0 16px", minHeight: "auto" }
             : { background: p.color, color: p.ink }
         }
@@ -99,7 +99,7 @@ export default function WorkPage({ params }) {
       ) : null}
 
       <section className="case-body">
-        {!p.hideCover ? (
+        {!(p.hideCover || p.category === "design") ? (
           p.image ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={p.image} alt={p.title} style={{ width: "100%", borderRadius: 24, boxShadow: "0 20px 50px rgba(0,0,0,0.5)" }} />
