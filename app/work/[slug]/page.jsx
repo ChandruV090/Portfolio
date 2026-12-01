@@ -43,7 +43,7 @@ export default function WorkPage({ params }) {
         <p>{p.summary}</p>
       </section>
 
-      {!p.hideMeta ? (
+      {!p.hideMeta && !p.facts?.length ? (
         <section className="case-meta">
           <div>
             <span className="label">Role</span>
